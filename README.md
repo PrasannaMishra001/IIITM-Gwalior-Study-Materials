@@ -13,7 +13,7 @@ This folder contains all the study materials for the 5th semester, primarily for
 | `MS603`     | [Business Economics](./Business-Economics/)                                  |
 | `EE303`     | [Microprocessor and Interfacing](./Microprocessor-and-Interfacing/)          |
 | `IT302`     | [Compiler Design](./Compiler-Design/)                                        |
-| `EE303`     | [Computer Graphics](./Computer-Graphics/)                                    |
-| `EE303`     | [Trustworthy Artificial Intelligence](./Trustworthy-Artificial-Intelligence/)|
+| `IT303`     | [Computer Graphics](./Computer-Graphics/)                                    |
+| `IT304`     | [Trustworthy Artificial Intelligence](./Trustworthy-Artificial-Intelligence/)|
 |-------------|------------------------------------------------------------------------------|
 
